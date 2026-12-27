@@ -215,4 +215,8 @@ Bare LEDs, small round boards and single cuts of LED strip.
 
 [saber-chassis-design](https://github.com/safwyls/saber-chassis-design) is a Claude skill for designing, checking and documenting chassis that hold parts like these.
 
+## License
+
+Models drawn for this library are [CC BY 4.0](LICENSE): use, change and share them, in work you sell too, as long as you give credit. The two GHv4 models are the exception: they're here with the board designer's permission. See [SOURCES.md](SOURCES.md).
+
 Product and company names belong to their owners, and are used here only to say which part a model represents.
